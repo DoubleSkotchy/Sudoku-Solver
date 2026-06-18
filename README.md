@@ -33,9 +33,11 @@ The core engine relies on a Depth-First Search (DFS) backtracking approach:
 
 ## 🛠️ Build and Run Instructions
 Prerequisites
+
 A C++ compiler (e.g., g++)
 
 Compilation
+
 Navigate to the root directory of the project and compile the source files, ensuring you link the include directory:
 ```
 g++ -I ./include src/Cell.cpp src/Board.cpp src/main.cpp -o sudoku_solver
@@ -46,6 +48,7 @@ Run the compiled executable:
 ./sudoku_solver
 ```
 🎮 Modifying the Puzzle
+
 To solve a different Sudoku board, open src/main.cpp and modify the samplePuzzle 2D array. Use 0 to represent empty cells. Recompile and run to see the solution!
 
 
